@@ -5,6 +5,7 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
+    font-size: 20PX;
     margin: 0;
   }
   
@@ -46,7 +47,7 @@ body {
   ul {
     list-style-type: none;
     padding: 0;
-  }
+  }c
   
   li {
     background: #f9f9f9;
@@ -69,10 +70,15 @@ body {
     border: none;
     color: white;
     padding: 5px 10px;
+    margin: 1px 15px;
     border-radius: 4px;
     cursor: pointer;
   }
   
   li button:hover {
     background: #c82333;
+  }
+  .completed {
+    text-decoration: line-through;
+    color: #888;
   }
